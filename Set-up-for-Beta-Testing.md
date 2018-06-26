@@ -20,13 +20,12 @@ Open a CMD window and locate the new traddangerous folder and run the following 
 `python trade.py import -P eddblink -O clean`
 
 This will rebuild the trade dangerous database.
+
 Once that has completed double-click the TDHelper shortcut on the desktop. TDHelper will now ask you to locate a number of files. The first will be the python.exe file. If you do not know where this is located and you have the prior version of TD Helper installed, start up the prior version of TDH2 and open the settings window. You will be able to see the pythin.exe location here. If you do not have a prior version of TD Helper then use the windows Search. Once you have located the pythin.exe file TDH2 will ask you to locate the trade.py file in the tradedangerous folder. Ensure that you select the newly downloaded version and not an old copy that you have on your hard-drive. finally, TDHelper will ask you to locate the AppConfigLocal.xml file. Is is normally found in "c:\users\<your user name>\Appdata\Local\Frontier_Developments\Products\elite-dangerous-64". If you do not have a normal instalation then use Window search to locate the AppConfigLocal.xml file.
 
 Note that if you cancel out of any of the file selection windows TDH2 will throw an exception. Simply click on the "Quit" button and try again.
 
 You will note that there are three main differences between TDH2 and TDH1. Firstly the version number in the title bar, secondly the "E"button has been removed and thirdly only the "Update DB" button remains from all the maddavo update/import options that used to be available. On pressing the "Update DB button" TDH2 will call the new trade.py file with the correct parameters to use the EDDBlink system.
-
-Once this has been completed, TDH2 is ready to use.
 
 So far the changes to TDH2 are few, just enough to be able to use it again. I plan to make further bug fixes once the current changes have been tested.
 
