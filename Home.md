@@ -6,7 +6,7 @@ A: Try Eyeonus' setup instructions: https://github.com/eyeonus/Trade-Dangerous/w
 **Q: I have an "ERROR: Unable to load Python 'requests' package" error, how do I fix it?**
 A: Go to your Scripts directory under wherever you installed Python (such as: C:\Python34\Scripts), Shift+Right Click in Explorer and select "Open Command Window Here", then type at the prompt: "pip install requests" (no quotes). After it finishes, re-run the "Update DB" command in TDHelper, and you should be set. This tends to happen when you first run Trade Dangerous after a fresh Python install.
 
-**Q: I can't find the AppConfig.xml file, where should I look?**
+**Q: I can't find the AppConfigLocal.xml file, where should I look?**
 A: Please consult Frontier's KB for further info on where to find the file depending on your install location: https://support.elitedangerous.com/kb/faq.php?id=108.
 
 **Q: Why doesn't the Pilot's Log import all the systems from my netLogs?**
