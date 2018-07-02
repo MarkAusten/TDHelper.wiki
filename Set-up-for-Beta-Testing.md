@@ -13,6 +13,22 @@ The latest version of TD can be found at https://github.com/eyeonus/Trade-Danger
 
 The latest version of EDDBlink can be found at https://github.com/eyeonus/EDDBlink. Point your browser at this page and click the "Clone or download" button follwed by the "Download ZIP" button. EDDBLink will be downloaded to your computer. Locate the ZIP file, open it in Windows Explorer, copy and paste the eddblink_plug.py file to the plugins folder in the tradedangerous folder you have recently created.
 
+The latest version of EDCE can be found at https://github.com/Andargor/edce-client. point your browser at this page and click the "Clone or download" button follwed by the "Download ZIP" button. EDCE will be downloaded to your computer. Locate the ZIP file, open it in Windows Explorer, copy and paste the files to a new folder on your computer, I suggest that you use 'edce_client' under the new TDHelper folder.
+
+Open a command window to the cdce_client folder. and enter the following command:
+
+`python ecde-setup.py`
+
+Follow the instructions to enter your Frontier Store username and password.
+
+Once that has completed, log on to your email and note down the verification code that you should have received from Frontier.
+
+Now enter the following command:
+
+`python edce_client.py`
+
+Enter your verification code when asked. If all is working correctly EDCE will display your commander name, the current system and station and your current ship.
+
 At this point you are ready to set up TDhelper.
 
 Open a CMD window and locate the new traddangerous folder and run the following command:
