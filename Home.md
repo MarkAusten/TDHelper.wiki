@@ -22,11 +22,8 @@ A: Click the button that looks like a gear in the Run options panel on the left 
 **Q: Is there a way to not have TDHelper auto-update at all? I want to keep a certain version.**
 A: The first way is to click the gear icon in the Run options panel, and select "Disable Auto-update", and then OK to save it to the config file. The second way is to simply add "/noupdate" (no quotes) to the end of your TDHelper shortcut.
 
-**Q: Is there a way to have multiple ship configurations?**
-A: If you Ctrl+Click the Load Settings/Save Settings buttons you can load or save an XML configuration file to a different name. A selector box in the center of the main panel allows you to choose among these XML files in the program's running directory.
-
 **Q: Is there a way to change the notification or unrecognized system sounds?**
 A: Just copy a WAV file named "notify.wav" and/or "unknown.wav" to the same directory as TDHelper and it will use that instead of the default sounds.
 
 **Q: How do I compile TDHelper after I clone from GIT?**
-A: Simply open the project solution in Visual Studio 2017 (Express for Windows is fine too), add a reference to the System.Data.SQLite.dll found in the working directory in the Solution Explorer/References folder if it doesn't already exist, switch to the Release build, edit the post-build script (see the note below for details on that), then use Rebuild from the Build menu. Once it finishes you can find the binaries in bin\Release under the working directory. There are no additional requirements right now aside from having a working install of .NET 4.5 or above.
+A: Simply open the project solution in Visual Studio 2017 (Express for Windows is fine too), add a reference to the System.Data.SQLite.dll, Newtonsoft.Json.dll and SharpConfig.dll found in the working directory in the Solution Explorer/References folder if it doesn't already exist, switch to the Release build, then use Rebuild from the Build menu. Once it finishes you can find the binaries in bin\Release under the working directory. There are no additional requirements right now aside from having a working install of .NET 4.5 or above.
