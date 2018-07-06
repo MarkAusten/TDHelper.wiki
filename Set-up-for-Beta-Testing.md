@@ -17,7 +17,7 @@ The latest version of EDCE can be found at https://github.com/Andargor/edce-clie
 
 Open a command window to the 'cdce' folder. and enter the following command:
 
-`python edce-setup.py`
+`python client-setup.py`
 
 Follow the instructions to enter your Frontier Store username and password.
 
