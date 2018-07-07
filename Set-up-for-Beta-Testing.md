@@ -39,7 +39,7 @@ Once that has completed double-click the TDHelper shortcut on the desktop. TDHel
 
 Note that if you cancel out of any of the file selection windows TDH2 will throw an exception. Simply click on the "Quit" button and try again.
 
-Once you have located all the required files wait a few seconds for the database to be rebuild and the netlog files read. You may see a 'Rebuilding Database' or 'Reading net logs' message appear if the process takes longer than 5 seconds.
+Once you have located all the required files wait a few seconds for the database to be rebuild and the netlog files read. You may see a 'Rebuilding Database' or 'Reading net logs' message appear if the process takes longer than 5 seconds. If you have a lot of net log files, then the wait for something to happen the first time could take some time, so please be patient.
 
 If you have a re-buy percentage that is not 5% you should now open the settings form and enter your re-buy percentage there in the appropriate place Once done, close the settings form.
 
