@@ -11,7 +11,7 @@ Install the latest versions of Trade Dangerous (TD) and EDDBlink in a new folder
 
 The latest version of TD can be found at https://github.com/eyeonus/Trade-Dangerous. Point your browser at this page and click the "Clone or download" button followed by the "Download ZIP" button. TD will be downloaded to your computer. Locate the ZIP file, open it in Windows Explorer, copy and paste all the files to the new trade dangerous folder you created.
 
-The latest version of EDCE can be found at https://github.com/Andargor/edce-client. Point your browser at this page and click the "Clone or download" button follwed by the "Download ZIP" button. EDCE will be downloaded to your computer. Locate the ZIP file, open it in Windows Explorer, copy and paste the files to a new folder on your computer, I suggest that you use 'edce' under the new TDH2 folder.
+The latest version of EDCE can be found at https://github.com/Andargor/edce-client. Point your browser at this page and click the "Clone or download" button follwed by the "Download ZIP" button. EDCE will be downloaded to your computer. Locate the ZIP file, open it in Windows Explorer, copy and paste the files to a new folder on your computer.
 
 Open a command window to the 'cdce' folder. and enter the following command:
 
