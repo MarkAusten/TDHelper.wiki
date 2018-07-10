@@ -1,16 +1,17 @@
 Home
 ====
 
-Trade Dangerous Helper is an extremely helpful GUI by Jon Wrights for the powerful command-line utility tradedangerous by Oliver Smith (latest horizon branch version: https://bitbucket.org/bgol/tradedangerous/branch/horizon).
-Sadly the last update of TDHelper is now over a year ago and due to changes in the netlog format the tool was not able to create the Pilot's log anymore. Jon Wright has kindly put his source code under the MIT License that allows me to modify and publish this code to ensure its functionality with the current Elite version.
-
-Cmdr Olklei
-
 2018.06.26
 ==========
 Trade Dangerous Helper has been updated. The excellent maddavo plugin stopped working some months ago and Cmdr Eyeonus wrote a new plugin that pulls data either from a server mainained by Cmdr Tromador or from the EDDB server as a fallback. This new pugin, EDDBlink, allowed TD Helper to work again but not as an integrated system. I have, therefore, removed all the maddavo plugin calls and substituted the EDDBlink plugin call allowing TD Helper to work again as intended. There were a few other bugs that got squished in the process and the application is currently in beta testing.
 
 Cmdr MarkAusten
+
+2016.08.28
+==========
+Trade Dangerous Helper is an extremely helpful GUI by Jon Wrights for the powerful command-line utility tradedangerous by Oliver Smith. Sadly the last update of TDHelper is now over a year ago and due to changes in the netlog format the tool was not able to create the Pilot's log anymore. Jon Wright has kindly put his source code under the MIT License that allows me to modify and publish this code to ensure its functionality with the current Elite version.
+
+Cmdr Olklei
 
 Trade Dangerous Helper
 ======================
