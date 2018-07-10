@@ -1,6 +1,3 @@
-Change Log
-==========
-
 v2.0.3.5
 --------
 * Fixed issue #7. TD Helper will now load without error when no INI file is available.
