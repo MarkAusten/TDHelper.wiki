@@ -1,5 +1,3 @@
-Frequently Asked Questions (Updated: 7/3/2015)
-==============================================
 **Q: I'm having trouble setting up Trade Dangerous, please help!**
 
 A: Try Eyeonus' setup instructions: https://github.com/eyeonus/Trade-Dangerous/wiki/Setup-Guide.
