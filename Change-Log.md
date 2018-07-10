@@ -10,7 +10,7 @@ v2.0.3.4
 --------
 * Updater additionally checks the file versions before downloading new version.
 * Fixed issue #3.
-* Fixed issue #5. TD Helpernow has settings for progress, No Planet and Planetary.
+* Fixed issue #5. TD Helper now has settings for progress, No Planet and Planetary.
 
 v2.0.3.3
 --------
