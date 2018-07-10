@@ -6,7 +6,7 @@ A: Try Eyeonus' setup instructions: https://github.com/eyeonus/Trade-Dangerous/w
 
 **Q: I have an "ERROR: Unable to load Python 'requests' package" error, how do I fix it?**
 
-A: Go to your Scripts directory under wherever you installed Python (such as: C:\Python34\Scripts), Shift+Right Click in Explorer and select "Open Command Window Here", then type at the prompt: "pip install requests" (no quotes). After it finishes, re-run the "Update DB" command in TDHelper, and you should be set. This tends to happen when you first run Trade Dangerous after a fresh Python install.
+A: Go to your Scripts directory under wherever you installed Python (such as: C:\Python34\Scripts) in Windows Explorer. Click the mouse pointer in the address bar at the right hand end so that the entire Window path is highlighted and then press 'delete. Enter 'cmd' in the address bar to open a command window in the current directory. Type: "pip install requests" (no quotes) and press ENTER. After it finishes, re-run the command and you should be set. This tends to happen when you first run Trade Dangerous after a fresh Python install.
 
 **Q: I can't find the AppConfig.xml file, where should I look?**
 
@@ -19,7 +19,7 @@ to pull from all netLogs, use Ctrl+Click on the "C" button. This will also force
 
 **Q: Why do systems deleted from the top of the Pilot's Log regenerate after I've removed them?**
 
-A: This is because they're being pulled from the most recent netLog every time an update tick happens. There is currently no way to bypass this behavior, but a workaround that might help involves forcing Elite Dangerous to make a new logfile: quit the game and log back in to force this. Then only the current system will regenerate, and not the previous set of systems. I'm still experimenting with ways to add an override that might help with this issue.
+A: This is because they're being pulled from the most recent netLog every time an update tick happens. There is currently no way to bypass this behavior, but a workaround that might help involves forcing Elite Dangerous to make a new logfile: quit the game and log back in to force this. Then only the current system will regenerate, and not the previous set of systems. 
 
 **Q: Can I add a custom set of options to the end of the Run command?**
 
