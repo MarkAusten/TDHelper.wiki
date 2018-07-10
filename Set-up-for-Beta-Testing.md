@@ -17,6 +17,10 @@ Open a command window to the 'cdce' folder. and enter the following command:
 
 `python client-setup.py`
 
+Note. You may need to enter the version number of python on a Mac computer. If you have version 3.7 installed, fo example, then  you should enter the command as:
+
+`python3.7 client-setup.py`
+
 Follow the instructions to enter your Frontier Store username and password.
 
 Once that has completed, log on to the email that you used to set up your Frontier Store account and note down the verification code that you should have received from Frontier.
@@ -35,15 +39,21 @@ Open a CMD window and locate the new traddangerous folder and run the following 
 
 This will rebuild the trade dangerous database.
 
-Once that has completed double-click the TDHelper shortcut on the desktop. TDHelper will now ask you to locate a number of files. The first will be the python.exe file. If you do not know where this is located and you have the prior version of TD Helper installed, start up the prior version of TD Helper and open the settings window. You will be able to see the pythin.exe location here. If you do not have a prior version of TD Helper then use the Windows Search. Once you have located the python.exe file TDH2 will ask you to locate the trade.py file in the tradedangerous folder. Ensure that you select the newly downloaded version and not an old copy that you have on your hard-drive. Next you will be asked to locate the 'edce_client.py' file and finally, TDHelper will ask you to locate the AppConfig.xml file. You should use this [link](https://support.frontier.co.uk/kb/faq.php?id=108) to find the correct location for your installation..
+Once that has completed double-click the TDHelper shortcut on the desktop. TDHelper will now ask you to locate a number of files. 
 
-Note that if you cancel out of any of the file selection windows TDH2 will throw an exception. Simply click on the "Quit" button and try again.
+The first will be the python.exe file. If you do not know where this is located and you have the prior version of TD Helper installed, start up the prior version of TD Helper and open the settings window. You will be able to see the python.exe location here. If you do not have a prior version of TD Helper then use the Windows Search. 
 
-Once you have located all the required files wait a few seconds for the database to be rebuild and the netlog files read. You may see a 'Rebuilding Database' or 'Reading net logs' message appear if the process takes longer than 5 seconds. If you have a lot of net log files, then the wait for something to happen the first time could take some time, so please be patient.
+Once you have located the python.exe file TDH2 will ask you to locate the trade.py file in the tradedangerous folder. Ensure that you select the newly downloaded version and not an old copy that you have on your hard-drive. 
 
-If you have a re-buy percentage that is not 5% you should now open the settings form and enter your re-buy percentage there in the appropriate place Once done, close the settings form.
+Next you will be asked to locate the 'edce_client.py' file and finally, TDHelper will ask you to locate the AppConfig.xml file. You should use this [link](https://support.frontier.co.uk/kb/faq.php?id=108) to find the correct location for your installation..
 
-Press the "Cmdr Profile" button to set up the available ships. TDH2 should download your profile and create an entry in the list of avilable configurations, one for each ship you have in the game. It will also select your current ship and switch to that load out.
+Note that if you cancel out of any of the file selection windows TDH2 will give you a warning message and exit once you have pressed the 'OK' button. You will not be able to use TDH2 until you have located the python.exe, the trade.py and AppConfig.xml files.
+
+Once you have located all the required files wait a few seconds for the database to be rebuild and the net log files read. You may see a 'Rebuilding Database' or 'Reading net logs' message appear if the process takes longer than 5 seconds. If you have a lot of net log files, then the wait for something to happen the first time could take some time, so please be patient.
+
+If you have a re-buy percentage that is not 5% you should now open the settings form and enter your re-buy percentage there in the appropriate place Once done, close the settings form. If you are an alpha backer, then your re-buy percentage will be 2.5%. For a beta backer this is 3.75%
+
+If you have installed EDCE the you can press the "Cmdr Profile" button to set up the available ships. TDH2 should download your profile and create an entry in the list of avilable configurations, one for each ship you have in the game. It will also select your current ship and switch to that load out.
 
 You will need to enter the laden and unladen values and the cargo capacity for all your ships as the commander profile does not include these. The cargo capacity will be set correctly for the current ship since the profile reports this, but not the jump ranges.
 
