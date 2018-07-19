@@ -1,3 +1,40 @@
+v2.0.4.2
+---------
+* Unique and loop may not be ticked at the same time.
+
+v2.0.4.1
+---------
+* Fixed settings button location.
+
+v2.0.4.0
+---------
+* Moved verbosity, progress and notify unknown system controls to settings form.
+* Increase height of buttons.
+* Increase width of square buttons to match new height.
+* Changed settings button icon and position.
+* Run and Cancel buttons disable immediately on click to prevent repeated clicks.
+* Changed hops and jumps minimums to 2 and 1 respectively.
+* Only add hops to command if direct is not checked.
+* Added Supply controls for Buy command.
+* Cargo limit for Buy, Sell and Old Data now set by cargo limit box unless this is zero in the which case the limit is set to 50;
+* Direct and loop may not be ticked at the same time.
+
+v2.0.3.9
+--------
+* Fixed issue #10 - Exception when TD database is locked by eddblink_listener.
+
+v2.0.3.8
+--------
+* Added splash screen to avoid a long "nothing happening" delay when first opening TDH.
+
+v2.0.3.7
+--------
+* Fixed issue #8 - Chime on completion of task. Play Alert check box in settings.
+
+v2.0.3.6
+--------
+* Fixed issue #9 Dropdowns not working correctly.
+
 v2.0.3.5
 --------
 * Fixed issue #7. TD Helper will now load without error when no INI file is available.
@@ -6,8 +43,8 @@ v2.0.3.5
 v2.0.3.4
 --------
 * Updater additionally checks the file versions before downloading new version.
-* Fixed issue #3.
-* Fixed issue #5. TD Helper now has settings for progress, No Planet and Planetary.
+* Fixed issue #3. 
+* Fixed issue #5. TD Helpernow has settings for progress, No Planet and Planetary.
 
 v2.0.3.3
 --------
