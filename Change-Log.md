@@ -1,3 +1,102 @@
+v2.0.8.2
+--------
+* Added missing Adder in initial ship list.
+* The ship list now lists the ships owned by the commander (after a Commander Profile update) followed by a list of all available ship in their "just bought" configuration. The two sections are separated by a line in the list.
+* Fixed bug where commodities on buy & sell panesl would not appear until you reselected the buy or sell query.
+* Changes log read time to 60 seconds.
+
+v2.0.8.1
+--------
+* Fixed issue #34. Add check box to include/exclude insurance in run calculations.
+* The pilot's log now initially only loads up the first 50 most recent systems. There are two new contxt menu options on the grid to load up the next 50 as well or all the systems.
+* removed Inset and delete row options from the grid context menu.
+* Added max capacity to ships data and used this value to set the maximum value allowed in the ship cargo capacity control.
+* Added code to detect comma decimal points and convert to full stop decimal points.
+
+v2.0.8.0
+--------
+* On first start up, before the commander profile option is run, the ship list now defaults to all the ships with their initial, just purchased, options.
+
+vv2.0.7.0
+--------
+* Changed the sections in which the ship data is stored to use the invaariant internal ship ID. This prevents problems when changing the ship's name or call sign.
+* Added new ComboBoxItem class that simulated the ListItem class found in MVC and ASP.
+* Moved ship data to config file.
+
+2.0.6.1
+--------
+* Fixed issue #33
+
+v2.0.6.0
+--------
+* Added new database maintenance form.
+* Moved analyse to new form.
+* Added vacuum command on new form.
+* fixed bug that tried to run ANALYSE or VACUUM via TD after processing.
+
+v2.0.5.9
+--------
+* Fixed issues #30, #31 & #32.
+
+v2.0.5.8
+--------
+* Fixed issue #29
+
+v2.0.5.7
+--------
+* Fixed issue #28
+* Only check for verbose setting once per session.
+
+v2.0.5.6
+--------
+* Fixed issue #25.
+* Fixed issue #26.
+* Fixed issue #27.
+
+v2.0.5.5
+--------
+* Fixed issues #22 & #23.
+
+v2.0.5.4
+--------
+* Fixed issue #21.
+* Fixed issue #20.
+* Fixed issue #19.
+* Changed order of some controls as suggested by Tromador.
+
+v2.0.5.3
+--------
+* Adding missing ship translations. 
+* Changed ship translation code to return the internal ship type if no translation entry is found.
+* Fixed issue #14.
+
+v2.0.5.2
+--------
+* Merged another pull request from eyeonus.
+* Skipvend is now persistent.
+
+v2.0.5.1
+--------
+* Merged pull request from eyeonus.
+
+v2.0.5.0
+--------
+* Changes the layout such that controls for a particular query are now all in one place.
+* Error message now on top of everything.
+* Updated SQLite libraries to include x64.
+* Added "PRAGMA optimise" on closing the database connections.
+* Added analyse option to database update.
+* Fixed bug where destinations were being blanked.
+
+v2.0.4.3
+--------
+* Fixed issue #13 - Unhandled exception at startup.
+* Fixed issue #14 - Unhandled exception updating Cmdr Profile.
+* Some layout changes suggested by CMDRs eyeonus and Tromador.
+* Removed Local and Route 'No Planet' check boxes. Use planetary N instead.
+* Changes caption on run button to 'Start' since 'Run' is a route calculation mode.
+* Large number of changes to ensure that only the required controls are visible for each query.
+
 v2.0.4.2
 ---------
 * Unique and loop may not be ticked at the same time.
@@ -43,7 +142,7 @@ v2.0.3.5
 v2.0.3.4
 --------
 * Updater additionally checks the file versions before downloading new version.
-* Fixed issue #3. 
+* Fixed issue #3.
 * Fixed issue #5. TD Helpernow has settings for progress, No Planet and Planetary.
 
 v2.0.3.3
