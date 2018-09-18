@@ -1,9 +1,19 @@
+v2.0.8.4
+--------
+* Sell commodity drop down now only allows one item to be selected.
+
+v2.0.8.3
+--------
+* Fixed issue #40.
+* Fixed issue #39.
+* Changed commoditiy drop down list to a check box form to allow multiple items to be selected.
+
 v2.0.8.2
 --------
 * Added missing Adder in initial ship list.
 * The ship list now lists the ships owned by the commander (after a Commander Profile update) followed by a list of all available ship in their "just bought" configuration. The two sections are separated by a line in the list.
 * Fixed bug where commodities on buy & sell panesl would not appear until you reselected the buy or sell query.
-* Changed log read time from 10 to 60 seconds.
+* Changes log read time to 60 seconds.
 
 v2.0.8.1
 --------
@@ -17,7 +27,7 @@ v2.0.8.0
 --------
 * On first start up, before the commander profile option is run, the ship list now defaults to all the ships with their initial, just purchased, options.
 
-vv2.0.7.0
+v2.0.7.0
 --------
 * Changed the sections in which the ship data is stored to use the invaariant internal ship ID. This prevents problems when changing the ship's name or call sign.
 * Added new ComboBoxItem class that simulated the ListItem class found in MVC and ASP.
