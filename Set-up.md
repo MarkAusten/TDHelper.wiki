@@ -12,23 +12,6 @@ Install the latest versions of Trade Dangerous (TD) and EDDBlink in a new folder
 
 The latest version of TD can be found at https://github.com/eyeonus/Trade-Dangerous. Point your browser at this page and click the "Clone or download" button followed by the "Download ZIP" button. TD will be downloaded to your computer. Locate the ZIP file, open it in Windows Explorer, copy and paste all the files to the new trade dangerous folder you created.
 
-### [Optional] Install EDCE
-The latest version of EDCE can be found at https://github.com/Andargor/edce-client. Point your browser at this page and click the "Clone or download" button follwed by the "Download ZIP" button. EDCE will be downloaded to your computer. Locate the ZIP file, open it in Windows Explorer, copy and paste the files to a new folder on your computer.
-
-Open a command window to the 'EDCE' folder. and enter the following command:
-
-`python client-setup.py`
-
-Follow the instructions to enter your Frontier Store username and password.
-
-Once that has completed, log on to the email that you used to set up your Frontier Store account and note down the verification code that you should have received from Frontier.
-
-Now enter the following command:
-
-`python edce_client.py`
-
-Enter your verification code when asked. If all is working correctly EDCE will display your commander name, the current system and station and your current ship.
-
 ### Set up TD Helper
 Open a CMD window and locate the new tradedangerous folder and run the following command:
 
@@ -51,8 +34,8 @@ Once you have located all the required files wait a few seconds for the database
 ### [Optional] Enter your re-buy percentage (requires EDCE]
 If you have a re-buy percentage that is not 5% you should now open the settings form and enter your re-buy percentage there in the appropriate place Once done, close the settings form. If you are an alpha backer, then your re-buy percentage will be 2.5%. For a beta backer this is 3.75%
 
-### [Optional] Download your commander profile (requires EDCE)
-If you have installed EDCE the you can press the "Cmdr Profile" button to set up the available ships. TDH2 should download your profile and create an entry in the list of avilable configurations, one for each ship you have in the game. It will also select your current ship and switch to that load out.
+### [Optional] Download your commander profile
+Press the "Cmdr Profile" button to set up the available ships. Login to Frontier, press the 'Valid' button, highlight all the resulting data (Firefox users will need to be on the 'Raw Data' tab) and paste this into the 'Access Token' control on the TDH2 settings page. Pressing the 'Cmdr Profile' button again should download your profile and create an entry in the list of available configurations, one for each ship you have in the game. It will also select your current ship and switch to that load out.
 
 You will need to enter the laden and unladen values and the cargo capacity for all your ships as the commander profile does not include these. The cargo capacity will be set correctly for the current ship since the profile reports this, but not the jump ranges.
 
