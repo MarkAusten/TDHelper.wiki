@@ -8,7 +8,7 @@ Download the latest version of TDHelper v2 (TDH2) from the [releases](https://gi
 ### [Optional] Create a desktop shortcut
 Right-click on the TDHelper.exe file and send to the Desktop as a short cut.
 
-Install the latest versions of Trade Dangerous (TD) and EDDBlink in a new folder for TD.
+### Install the latest versions of Trade Dangerous (TD) in a new folder for TD.
 
 The latest version of TD can be found at https://github.com/eyeonus/Trade-Dangerous. Point your browser at this page and click the "Clone or download" button followed by the "Download ZIP" button. TD will be downloaded to your computer. Locate the ZIP file, open it in Windows Explorer, copy and paste all the files to the new trade dangerous folder you created.
 
