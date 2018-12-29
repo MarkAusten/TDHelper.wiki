@@ -21,7 +21,7 @@ This will rebuild the trade dangerous database.
 
 Once that has completed run TDHelper. TDHelper will now ask you to locate a number of files. 
 
-The first will be the python.exe file. If you do not know where this is located and you have the prior version of TD Helper installed, start up the prior version of TD Helper and open the settings window. You will be able to see the python.exe location here. If you do not have a prior version of TD Helper then use the Windows Search. 
+The first will be the python.exe file. If you do not know where this is located and you have the prior version of TD Helper installed, start up the prior version of TD Helper and open the settings window. You will be able to see the python.exe location here. If you do not have a prior version of TD Helper then use the Windows Search. Note that this must be python 3, the current latest stable version is python 3.7.
 
 Once you have located the python.exe file TDH2 will ask you to locate the trade.py file in the tradedangerous folder. Ensure that you select the newly downloaded version and not an old copy that you have on your hard-drive. 
 
