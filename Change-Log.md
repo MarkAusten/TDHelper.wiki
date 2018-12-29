@@ -1,3 +1,10 @@
+v2.1.0.0
+--------
+* NetLogs disabled if the user presses cancel when asked to locate the AppConfig.xml file.
+* EDCE removed.
+* Commander Profile requires access token from Frontier.
+* Added Krait Phantom and Mamba ship data.
+
 v2.0.8.5
 --------
 * Only update the commodity lists if they have not been previously set.
