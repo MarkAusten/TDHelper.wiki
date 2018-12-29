@@ -25,13 +25,13 @@ The first will be the python.exe file. If you do not know where this is located 
 
 Once you have located the python.exe file TDH2 will ask you to locate the trade.py file in the tradedangerous folder. Ensure that you select the newly downloaded version and not an old copy that you have on your hard-drive. 
 
-Next you will be asked to locate the 'edce_client.py' file and finally, TDHelper will ask you to locate the AppConfig.xml file. You should use this [link](https://support.frontier.co.uk/kb/faq.php?id=108) to find the correct location for your installation..
+If you cancel out for the file selection dialog when asked for a valid AppConfig.xml file then scanning of the NetLog files will be disabled.
 
-Note that if you cancel out of all but the EDCE file selection windows TDH2 will give you a warning message and exit once you have pressed the 'OK' button. You will not be able to use TDH2 until you have located the python.exe, the trade.py and AppConfig.xml files.
+Note that if you cancel out of the python.exe or trade.py file selection windows TDH2 will give you a warning message and exit once you have pressed the 'OK' button. You will not be able to use TDH2 until you have located the python.exe and the trade.py files.
 
 Once you have located all the required files wait a few seconds for the database to be rebuild and the net log files read. You may see a 'Rebuilding Database' or 'Reading net logs' message appear if the process takes longer than 5 seconds. If you have a lot of net log files, then the wait for something to happen the first time could take some time, so please be patient.
 
-### [Optional] Enter your re-buy percentage (requires EDCE]
+### [Optional] Enter your re-buy percentage
 If you have a re-buy percentage that is not 5% you should now open the settings form and enter your re-buy percentage there in the appropriate place Once done, close the settings form. If you are an alpha backer, then your re-buy percentage will be 2.5%. For a beta backer this is 3.75%
 
 ### [Optional] Download your commander profile
