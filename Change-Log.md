@@ -1,3 +1,8 @@
+v2.1.0.1
+--------
+* Changed to use the EDAPI plugin supplied with tradedangerous. Thanks to gazelle and eyeonus for updating this.
+* Added cAPI timeout to prevent hammering of the API.
+
 v2.1.0.0
 --------
 * NetLogs disabled if the user presses cancel when asked to locate the AppConfig.xml file.
