@@ -35,7 +35,7 @@ Once you have located all the required files wait a few seconds for the database
 If you have a re-buy percentage that is not 5% you should now open the settings form and enter your re-buy percentage there in the appropriate place Once done, close the settings form. If you are an alpha backer, then your re-buy percentage will be 2.5%. For a beta backer this is 3.75%
 
 ### [Optional] Download your commander profile
-Press the "Cmdr Profile" button to set up the available ships. Login to Frontier, press the 'Valid' button, highlight all the resulting data (Firefox users will need to be on the 'Raw Data' tab) and paste this into the 'Access Token' control on the TDH2 settings page. Pressing the 'Cmdr Profile' button again should download your profile and create an entry in the list of available configurations, one for each ship you have in the game. It will also select your current ship and switch to that load out.
+Press the "Cmdr Profile" button to set up the available ships. Login to Frontier, press the 'Valid' button and your profile should download creating an entry in the list of available configurations, one for each ship you have in the game. It will also select your current ship and switch to that load out. You will not be able to download your profile again for 60 seconds.
 
 You will need to enter the laden and unladen values and the cargo capacity for all your ships as the commander profile does not include these. The cargo capacity will be set correctly for the current ship since the profile reports this, but not the jump ranges.
 
